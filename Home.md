@@ -11,7 +11,7 @@ The Dyninst test suite contains the tools to verify that Dyninst and its compone
 
 Common tasks for developers include:
 
-* adding tests
+* [adding tests](../Adding_Tests)
 * configuring the test suite
 * building the test suite
 * running the test suite
